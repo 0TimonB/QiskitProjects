@@ -1,0 +1,5 @@
+based on https://quantum.cloud.ibm.com/learning/en/courses/use-a-qc-today/quantum-mechanics-basics
+
+The lessons is about the basics of the hadamard gate, superposition, quantum measurement, bellstates, the CNOT gate and the X gate.
+
+(see pdf with same title in this directory)
