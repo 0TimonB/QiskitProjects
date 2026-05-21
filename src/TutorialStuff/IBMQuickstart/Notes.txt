@@ -1,0 +1,22 @@
+Current open questions:
+
+21.05.26 - lesson 2 just done:
+
+Q:
+The CNOT Gate seems to be available in 2 flavours,
+the first qubit being the control state and the second qubit being the target state (and vice versa).
+So whats up with that? Chatgpt said that the CNOT Gate in the lesson isn't the standart one!
+Also I didn't need a z-Gate which I had to use in the first lesson to get negative phases in the bell-states.
+This seems weird!
+
+A:
+...
+
+Q:
+The X-Gate is one of the Pauli Gates and part of the Pauli group!
+(Wolfgang Pauli (1900 - 1958) was a austrian theoretic physicist and the founder of modern quantum mechanics.) src: chatgpt ¯\_(ツ)_/¯
+The pauli group consists of the X, Y, Z and I gates (X = Quantum Not Gate, I = Identity, does nothing)
+Whats up with the Z and Y gate?
+
+A:
+...
